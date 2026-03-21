@@ -1,0 +1,111 @@
+body{
+    background-color: antiquewhite;
+    font-family: Arial, sans-serif;
+}
+
+/* Bannière */
+.banner {
+    background-image: url(img1.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 124px;
+    position: relative;
+    color: white;
+}
+.banner-content {
+    position: relative;
+    height: 100%;
+    background-color: #000000;
+}
+
+/* Menu */
+.navbar-custom {
+    background-color: #000000;
+}
+.navbar-custom .nav-link {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.navbar-custom .nav-link:hover {
+    color: rgb(91, 191, 244);
+}
+.navbar-custom2 {
+    margin: 10px;
+    background-color: #000000;
+    border-radius: 15px;
+    height: 80px;
+
+}
+       
+.navbar-custom2 .nav-link {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}       
+.navbar-custom2 .nav-link:hover {
+    color: rgb(91, 191, 244);
+}
+/* Contenu */
+.content {
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    color: #000000;
+    width: 100%;
+    border-radius: 20px;
+}
+/* Logo dans la bannière */
+.logo {
+    position: absolute;
+    top: 1px;
+    left: 1px;
+}
+.logo img {
+    width: 160px;
+    height: auto;
+    z-index: 1000;
+}
+.En-savoir-plus{
+    color: rgb(255, 255, 255);
+    padding: 8px 30px;
+    margin-top: 10px;
+    margin-left:70px;;
+    font-size: 25px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+    border-top-right-radius: 0;
+    transition: 0.5s;
+    border: none;
+    background-position: center;
+}
+.En-savoir-plus:hover {
+    color: rgb(91, 191, 244);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
+ul{
+    text-align: center;
+}
+p{
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+}
+.point{
+    display: list-item;
+    text-decoration: underline;
+    font-weight: bold;
+}
+.pht{
+    border-radius: 20px;
+    border: 2px black solid;
+}
+.points{
+    display: list-item;
+    font-weight: bold;   
+}

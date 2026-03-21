@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildlife Zoo - Discover Nature</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .animal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .animal-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            background-color: #fafafa;
+            box-shadow: 8px 8px 10px black;
+            margin-bottom:10px;
+            
+        }
+
+        .animal-card:hover{
+            transform: scale(1.1);
+        }
+
+        .animal-card img {
+            max-width: 100%;
+            height:200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        .text-welcom{
+          font-size: large;
+          width:100%;
+          text-align: center;
+        }
+        /* Responsive design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+            .animal-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 40px;
+}
+
+.info-section {
+  background: #ffffff;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  padding: 30px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: #2e8b57;
+  margin-bottom: 15px;
+}
+
+h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.price-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.price-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+#vc{
+  scroll-margin-top: 50px;
+}
+.price-list li:last-child {
+  border-bottom: none;
+}
+
+.note {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+address {
+  font-style: normal;
+  line-height: 1.8;
+}
+
+a {
+  color: #2e8b57;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Wildlife Zoo</h1>
+        <p class="text-welcom">Explore the wonders of nature and meet amazing animals!</p>
+    </header>
+    
+    <nav>
+        <a href="../index.html">d'accueil</a>
+        <a href="../A_PROPOS_DU_ZOO/À PROPOS DU ZOO.html">À propos du zoo</a>
+        <a href="../ANIMAUX/ANIMAUX.html">Animaux</a>
+        <a href="../activités & visites/code/Visites.html">Visites & Activités</a>
+        <a href="page2.html#vc">Contact</a>                              
+    </nav>
+    
+    <main>
+        <section id="home">
+            <h2>About Our Zoo</h2>
+            <p>Wildlife Zoo is dedicated to conservation, education, and fun. We house over 200 species in naturalistic habitats. Come visit us to learn about wildlife and support our efforts to protect endangered animals.</p>
+            <img src="Zoo_images/zoo.png" alt="Zoo Entrance" style="width: 100%; border-radius: 8px; margin-top: 20px;">
+        </section>
+        
+        <section id="animals">
+            <h2>Featured Animals</h2>
+            <div class="animal-grid">
+                <div class="animal-card">
+                    <img src="Zoo_images/Lion.jpg" alt="Lion">
+                    <h3>Lion</h3>
+                    <p>The king of the jungle! Learn about their social behavior and habitats.</p>
+                </div>
+                <div class="animal-card">
+                    <img src="Zoo_images/Elephant.jpg" alt="Elephant">
+                    <h3>Elephant</h3>
+                    <p>Gentle giants with incredible memory. Discover their role in ecosystems.</p>
+                </div>
+                <div class="animal-card">
+                    <img src="Zoo_images/Penguin.jpg" alt="Penguin">
+                    <h3>Penguin</h3>
+                    <p>Adorable swimmers! Explore their Antarctic adventures.</p>
+                </div>
+                <div class="animal-card">
+                    <img src="Zoo_images/Giraffe.jpg" alt="Giraffe">
+                    <h3>Giraffe</h3>
+                    <p>Tallest mammals on Earth. Fun facts about their long necks!</p>
+                </div>
+                <section class="info-section">
+    <h2 id="vc">Tickets & Hours</h2>
+
+    <p><strong>Opening Hours:</strong> 9:00 AM – 6:00 PM (Daily)</p>
+
+    <h3>Ticket Prices</h3>
+    <ul class="price-list">
+      <li><span>Adults</span><span>$25</span></li>
+      <li><span>Children (Under 12)</span><span>$15</span></li>
+      <li><span>Seniors</span><span>$20</span></li>
+    </ul>
+
+    <p class="note">
+      Book online or visit our ticket booth. Group discounts available.
+    </p>
+  </section>
+
+  <section class="info-section">
+    <h2>Contact Us</h2>
+
+    <address>
+      <p><strong>Address:</strong> 123 Zoo Lane, Nature City, NC 12345</p>
+      <p><strong>Phone:</strong> <a href="tel:1234567890">(123) 456-7890</a></p>
+      <p><strong>Email:</strong> <a href="mailto:info@wildlifezoo.com">info@wildlifezoo.com</a></p>
+    </address>
+
+    <p class="note">
+      Follow us on social media for updates.
+    </p>
+  </section>
+  <section class="info-section offers">
+  <h2>Special Offers</h2>
+
+  <ul class="offer-list">
+    <li>
+      <h4>Family Fun Pack</h4>
+      <p>Buy 2 Adult tickets and get 1 Child ticket <strong>FREE</strong>.</p>
+    </li>
+
+    <li>
+      <h4>Senior Saver Day</h4>
+      <p>Seniors enjoy <strong>25% off</strong> admission every Tuesday.</p>
+    </li>
+
+    <li>
+      <h4>Early Bird Special</h4>
+      <p>Visit before 11:00 AM and receive <strong>$5 off</strong> any ticket.</p>
+    </li>
+
+    <li>
+      <h4>Group Discount</h4>
+      <p>Groups of 10 or more receive <strong>15% off</strong> total admission.</p>
+    </li>
+  </ul>
+
+  <p class="note">
+    *Offers are for practice purposes only and not valid for real purchases.*
+  </p>
+</section>
+<section class="info-section souvenirs">
+  <h2>Zoo Souvenirs</h2>
+  <ul class="souvenir-list">
+    <li>
+      <span class="item">Plush Animal Toys</span>
+      <span class="price">$12.99</span>
+    </li>
+    <li>
+      <span class="item">Zoo Logo T-Shirts</span>
+      <span class="price">$19.99</span>
+    </li>
+    <li>
+      <span class="item">Reusable Water Bottles</span>
+      <span class="price">$9.99</span>
+    </li>
+    <li>
+      <span class="item">Postcards (Set of 5)</span>
+      <span class="price">$4.99</span>
+    </li>
+    <li>
+      <span class="item">Kids Safari Hats</span>
+      <span class="price">$7.99</span>
+    </li>
+  </ul>
+
+  <p class="note">
+    *Souvenirs available at the gift shop near the main entrance.*
+  </p>
+</section>
+</body>
+</html>

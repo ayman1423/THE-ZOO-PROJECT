@@ -1,0 +1,62 @@
+html,body{
+    background-color: antiquewhite;
+    box-sizing: border-box;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  transition: 1000ms ease;
+}
+.navbar a:hover {
+  text-decoration:underline;
+  color: #00ccff;
+}
+.img-top-left{
+    width: 160px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    height: auto;
+    z-index: 1000; /*mettre le logo en avant-plan*/
+}
+h1{
+    color: aliceblue;
+    font-style:arial;
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+    text-align: center;
+    font-size: 40px;
+}
+header{
+  position: relative;
+  height: 100px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:  rgb(0, 0, 0);
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+}
+.card {
+  flex: 0 0 48%; /* chaque carte prend ~50% de la largeur */
+  border:none;
+  text-align: center;
+  margin: 10px;
+  border-radius: 15px;
+  background-color: rgb(255, 255, 255);
+}
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  height: 250px;
+  width: 90%;
+  padding: 5%;
+}

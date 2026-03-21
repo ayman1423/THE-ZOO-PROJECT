@@ -1,0 +1,150 @@
+html,body{
+    background-color: antiquewhite;
+    box-sizing: border-box;
+}
+.titre{
+    color: aliceblue;
+    font-style:arial;
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+    text-align: center;
+    font-size: 40px;
+}
+.img-top-left{
+    width: 160px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    height: auto;
+    z-index: 1000; /*mettre le logo en avant-plan*/
+}
+h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  transition: 1000ms ease;
+  background-color: #000000;
+}
+.navbar a:hover {
+  text-decoration:underline;
+  color: #00ccff;
+}
+header{
+  position: relative;
+  height: 100px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:  rgb(0, 0, 0);
+}
+.le_passé {
+  background-color: #ffffff;
+  height: 350px;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+.la_renaissance {
+  background-color: #ffffff;
+  height: 350px;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+.la_moderne {
+  background-color:  #ffffff;
+  height: 350px;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+.le_future {
+  background-color: #ffffff;
+  height: 350px;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+p {
+  width: 100%;
+  font-size: 30px;
+  text-align: center;
+}
+.ss{
+    color:#ffffff;
+    font-size: 50px;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0px 0px 30px #693711 ;
+    font-weight: bold;
+}
+.ceinture{
+    position: relative;
+    width:100%;                     /* largeur du conteneur=largeur visible */
+    overflow: hidden;               /* cache tous ce qui passe a droite/gauche */
+}
+.carousel-track {
+  display: flex;
+  margin-top: 25px;
+}
+.carousel-img {
+  width: 300px;
+  flex-shrink: 0;
+  transition: transform 0.5s ease-in-out;
+}
+.cta{
+  text-align: center;
+  margin: 30px 0;                    /*espace en haut et en bas puis a droit et a gauche*/
+}
+.link{
+  display: inline-block;             /*pour utiliser padding et rendre le lien cliquable*/
+  padding: 14px 28px;
+  font-size: 18px;
+  font-family: arial,sans-serif;
+  font-weight: bold;                       /*met le text en gras*/
+  text-decoration: none;                   /*supprime le soulignement du lien*/
+  color: white;
+  background-color: #6a3df0;              /*couleur du fond du boutton*/
+  border-radius: 30px;
+  transition: all 0.3s ease;              /*ajouter un delai de temps pour afficher le hover doucement*/
+}
+.link:hover{
+  background-color: #4e2fcf;
+  transform: translate(-3px);                   /*déplace le bouton un peu en haut*/
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0);    /*ajouter un ombre...0:pas a gauche/droit-8:vers le bas-20:flou-rgba:noir semi transparent*/
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+}
+.card {
+  flex: 0 0 48%; /* chaque carte prend ~50% de la largeur */
+  border: 1px solid #000000;
+  text-align: center;
+  margin: 10px;
+  background-color: rgb(241, 232, 221);
+  border-radius: 15px;
+  margin-top: 25px;
+}
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.txt{
+    color: beige;
+    font-size: 25px;
+    text-align: left;
+    background-color: #ffffff;
+    color: #000000;
+}
